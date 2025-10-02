@@ -1,4 +1,6 @@
-# trabalho
+# trabalho 
+// Erick Vinicius 
+// 24114290080
 # Creating project files and zipping them for the user to download.
 import os, json, zipfile, textwrap, pathlib
 project_root = "/mnt/data/api-rest-projeto"
